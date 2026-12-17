@@ -1,0 +1,25 @@
+# Achievement pop-up for PengVIn (native mod, ABI v1).
+# Plays Meritline's Xbox achievement notification (pre-rendered frames) in the game's overlay,
+# with the Xbox unlock sound through the game's audio, whenever PengVIn records a new unlock.
+# Build (pengvin-build container):  cargo build --release
+[package]
+name = "achievement-popup"
+version = "1.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pengvin-mod = { path = "vendor/pengvin-mod" }
+png = "0.17"
+serde_json = "1"
+libc = "0.2"
+toml = "=1.2.2"
+toml_edit = "=0.25.21"
+
+[profile.release]
+opt-level = 3
+
+[workspace]

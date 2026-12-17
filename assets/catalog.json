@@ -1,0 +1,497 @@
+[
+ {
+  "id": "1",
+  "name": "Like paradise",
+  "description": "Complete the “Big Catch” mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "2",
+  "name": "Paradise lost",
+  "description": "Complete Chapter 1.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 20,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "3",
+  "name": "Sex, parties and drug money",
+  "description": "Complete Chapter 2.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 20,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "4",
+  "name": "Vice City, baby!",
+  "description": "Complete Chapter 3.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 20,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "5",
+  "name": "Top of the world, Mom",
+  "description": "Complete Chapter 4.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 20,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "6",
+  "name": "Know when to quit",
+  "description": "Complete the final mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 50,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "7",
+  "name": "Do you trust me?",
+  "description": "Complete the “Morning Exercise” mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 10,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "8",
+  "name": "Break the bank",
+  "description": "Complete the “Cartel Heist” mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 25,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "9",
+  "name": "Family matters",
+  "description": "Complete the “Adult Games” mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "10",
+  "name": "Change the record",
+  "description": "Complete the “Main Attraction” mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "11",
+  "name": "Preflight preparation",
+  "description": "Complete the airport confrontation mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 25,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "12",
+  "name": "Snowstorm",
+  "description": "Complete the “Operation Animal Fury” mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 25,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "13",
+  "name": "The long road",
+  "description": "Complete the game 100%.",
+  "locked_description": "Complete the game 100%.",
+  "gamerscore": 100,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "14",
+  "name": "Stunt enthusiasts",
+  "description": "Perform 250 stunts.",
+  "locked_description": "Perform 250 stunts.",
+  "gamerscore": 40,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "15",
+  "name": "Wide interests",
+  "description": "Try every type of activity once.",
+  "locked_description": "Try every type of activity once.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "16",
+  "name": "Marksman",
+  "description": "Earn gold in every shooting range challenge.",
+  "locked_description": "Earn gold in every shooting range challenge.",
+  "gamerscore": 40,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "17",
+  "name": "Top Fun",
+  "description": "Win all Top Fun races.",
+  "locked_description": "Win all Top Fun races.",
+  "gamerscore": 15,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "18",
+  "name": "Money, not fame",
+  "description": "Win 20 different races.",
+  "locked_description": "Win 20 different races.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "19",
+  "name": "Hooked",
+  "description": "Beat Cal in the fishing competition.",
+  "locked_description": "Beat Cal in the fishing competition.",
+  "gamerscore": 10,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "20",
+  "name": "Skilled hands",
+  "description": "Complete an arcade game.",
+  "locked_description": "Complete an arcade game.",
+  "gamerscore": 10,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "21",
+  "name": "Road to rehabilitation",
+  "description": "Complete Andy's final mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "22",
+  "name": "We need a bigger boat",
+  "description": "Complete Kenton's final mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "23",
+  "name": "Lone rider",
+  "description": "Complete Billy's final mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "24",
+  "name": "Strangers and eccentrics",
+  "description": "Complete 8 mission chains for Leonida residents.",
+  "locked_description": "Complete 8 mission chains for Leonida residents.",
+  "gamerscore": 30,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "25",
+  "name": "Supply and demand",
+  "description": "Complete Randy's final mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 20,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "26",
+  "name": "Round and round",
+  "description": "Complete Tyrone's final mission.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "27",
+  "name": "More positivity",
+  "description": "Meditate at every meditation spot in Leonida.",
+  "locked_description": "Meditate at every meditation spot in Leonida.",
+  "gamerscore": 10,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "28",
+  "name": "Fair game",
+  "description": "Hunt a unique animal for Bret.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 15,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "29",
+  "name": "Hands off the deck",
+  "description": "Collect 3 sets of collectible cards.",
+  "locked_description": "Collect 3 sets of collectible cards.",
+  "gamerscore": 30,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "30",
+  "name": "Probing",
+  "description": "Use the WAiNK app at 100 locations.",
+  "locked_description": "Use the WAiNK app at 100 locations.",
+  "gamerscore": 30,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "31",
+  "name": "Last but not least",
+  "description": "Complete 50 challenges.",
+  "locked_description": "Complete 50 challenges.",
+  "gamerscore": 5,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "32",
+  "name": "Hot couple",
+  "description": "Escape a four-star wanted level with your partner.",
+  "locked_description": "Escape a four-star wanted level with your partner.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "33",
+  "name": "Retail therapy",
+  "description": "Rob 3 stores in a row with your partner without losing your wanted level.",
+  "locked_description": "Rob 3 stores in a row with your partner without losing your wanted level.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "34",
+  "name": "Sharp eye",
+  "description": "Find 100 vehicles.",
+  "locked_description": "Find 100 vehicles.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "35",
+  "name": "Quick draw",
+  "description": "Take down 5 enemies during one use of combat focus.",
+  "locked_description": "Take down 5 enemies during one use of combat focus.",
+  "gamerscore": 10,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "36",
+  "name": "Catch me if you can",
+  "description": "Make an unplanned takeoff from the airport.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 10,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "37",
+  "name": "Tank expert",
+  "description": "It's hot inside those Rhinos.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 10,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "38",
+  "name": "Invisible",
+  "description": "Rob a jewelry store without being detected.",
+  "locked_description": "Rob a jewelry store without being detected.",
+  "gamerscore": 10,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "39",
+  "name": "Maximum withdrawal",
+  "description": "Rob 5 bank vaults and escape.",
+  "locked_description": "Rob 5 bank vaults and escape.",
+  "gamerscore": 40,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "40",
+  "name": "Classic blitz",
+  "description": "Rob an armored van and escape.",
+  "locked_description": "Rob an armored van and escape.",
+  "gamerscore": 10,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "41",
+  "name": "State of good vibes",
+  "description": "Visit every corner of Leonida.",
+  "locked_description": "Visit every corner of Leonida.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "42",
+  "name": "Pest control",
+  "description": "Rob every gang's hideout.",
+  "locked_description": "Rob every gang's hideout.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "43",
+  "name": "In the beginning…",
+  "description": "Drink a cocktail overlooking Ocean Beach.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "44",
+  "name": "Major renovation",
+  "description": "Drive out of a dealership through its window.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "45",
+  "name": "Let's go bowling",
+  "description": "Clear the Colts' bowling club.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "46",
+  "name": "Personal best",
+  "description": "A set for two.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "47",
+  "name": "Judge by actions",
+  "description": "Decisions made (good and bad).",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "48",
+  "name": "Just unlucky",
+  "description": "Attempt number two.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "49",
+  "name": "The truth is out there",
+  "description": "What was that?",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "50",
+  "name": "Bowling pins",
+  "description": "Hit pedestrians while driving past.",
+  "locked_description": "Keep playing to reveal this achievement.",
+  "gamerscore": 5,
+  "hidden": true,
+  "icon": null
+ },
+ {
+  "id": "51",
+  "name": "Every penny counts",
+  "description": "Earn $250,000 laundering marked bills through contacts.",
+  "locked_description": "Earn $250,000 laundering marked bills through contacts.",
+  "gamerscore": 20,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "52",
+  "name": "Big spender",
+  "description": "Spend $100,000 in stores.",
+  "locked_description": "Spend $100,000 in stores.",
+  "gamerscore": 15,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "53",
+  "name": "Little boxes",
+  "description": "Buy every garage for sale.",
+  "locked_description": "Buy every garage for sale.",
+  "gamerscore": 15,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "54",
+  "name": "I'll be there soon",
+  "description": "Register 10 vehicles using the Scooter Bros app.",
+  "locked_description": "Register 10 vehicles using the Scooter Bros app.",
+  "gamerscore": 15,
+  "hidden": false,
+  "icon": null
+ },
+ {
+  "id": "1000",
+  "name": "Achievement #1000",
+  "description": "Unlocked in the title.",
+  "locked_description": "Complete the requirement in the title.",
+  "gamerscore": 0,
+  "hidden": false,
+  "icon": null
+ }
+]

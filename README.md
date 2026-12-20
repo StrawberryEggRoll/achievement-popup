@@ -9,6 +9,14 @@ A native [PengVIn](https://app.radicle.xyz/nodes/seed.radicle.garden/rad:z2K8fti
 
 Only one pop-up ever plays per unlock: with PengVIn's own pop-up on, the mod stays silent and only supplies the names, descriptions and icons. A window in the game offers to switch PengVIn's off (it changes only that one line of `config.toml` and keeps a backup).
 
+## Screenshots
+
+| Pop-up | Rare pop-up (40G+) |
+|---|---|
+| ![Achievement pop-up](docs/popup.jpg) | ![Rare achievement pop-up](docs/rare-popup.jpg) |
+
+![Achievements list](docs/achievements-list.jpg)
+
 ## Download
 
 What's new: see [CHANGELOG.md](CHANGELOG.md).

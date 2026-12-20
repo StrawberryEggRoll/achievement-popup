@@ -48,8 +48,8 @@ fn pick_profile(store: &serde_json::Value) -> Option<&serde_json::Map<String, se
     best.get("entries")?.as_object()
 }
 
-/// Same list and order as PengVIn's launcher (`achievements::list_from`): unlocked first, then
-/// locked, then locked hidden, each by id. Names come from PengVIn's catalog when it has real
+/// PengVIn's achievement list, ordered like Steam: in progress (closest first, hidden ones never),
+/// unlocked (newest first), other locked, locked hidden. Names come from PengVIn's catalog when it has real
 /// ones, else from the bundled copy; icons from the catalog, else `<mod folder>/icons`.
 pub fn load(state: &Path, mod_dir: &Path) -> Vec<Item> {
     let catalog_file = state.join("achievements_catalog.json");
@@ -92,13 +92,21 @@ pub fn load(state: &Path, mod_dir: &Path) -> Vec<Item> {
             })
         })
         .collect();
+    // Steam-like: the ones you're closest to first (locked, not hidden, some progress, highest %),
+    // then unlocked (newest first), then the other locked ones, then locked hidden ones, each by id.
     out.sort_by(|a, b| {
-        let bucket = |i: &Item| match (i.unlocked, i.hidden) {
-            (true, _) => 0u8,
-            (false, false) => 1,
-            (false, true) => 2,
+        let bucket = |i: &Item| match (i.unlocked, i.hidden, i.progress) {
+            (false, false, p) if p > 0 => 0u8,
+            (true, _, _) => 1,
+            (false, false, _) => 2,
+            (false, true, _) => 3,
         };
-        (bucket(a), num_key(&a.id)).cmp(&(bucket(b), num_key(&b.id)))
+        let within = |i: &Item| match bucket(i) {
+            0 => (100 - i.progress as i64, 0),
+            1 => (-i.unlocked_at, 0),
+            _ => (0, 0),
+        };
+        (bucket(a), within(a), num_key(&a.id)).cmp(&(bucket(b), within(b), num_key(&b.id)))
     });
     out
 }
@@ -373,7 +381,7 @@ mod tests {
     }
 
     #[test]
-    fn lists_like_pengvin_with_progress_and_order() {
+    fn closest_first_then_unlocked_newest_then_locked_then_hidden() {
         let state = scratch("list");
         let mods = scratch("list-mod");
         fs::write(
@@ -381,21 +389,36 @@ mod tests {
             r#"{"profiles":{"default":{"entries":{
                 "19":{"unlocked":true,"unlocked_at":1797474516,"progress":100},
                 "1":{"unlocked":true,"unlocked_at":1797400000,"progress":100},
-                "13":{"unlocked":false,"unlocked_at":0,"progress":10}}}}}"#,
+                "13":{"unlocked":false,"unlocked_at":0,"progress":10},
+                "20":{"unlocked":false,"unlocked_at":0,"progress":80}}}}}"#,
         )
         .unwrap();
         let items = load(&state, &mods);
         assert_eq!(items.len(), 54, "placeholder 1000 left out");
-        assert_eq!(items[0].id, "1");
-        assert_eq!(items[1].id, "19");
-        assert!(items[0].unlocked && items[1].unlocked && !items[2].unlocked);
-        let i13 = items.iter().find(|i| i.id == "13").unwrap();
-        assert_eq!(i13.progress, 10);
-        // locked hidden ones come last
+        let ids: Vec<&str> = items.iter().take(4).map(|i| i.id.as_str()).collect();
+        assert_eq!(ids, ["20", "13", "19", "1"], "80% then 10% in progress, then newest unlock first");
+        assert_eq!(items[1].progress, 10);
         let first_hidden = items.iter().position(|i| !i.unlocked && i.hidden).unwrap();
         assert!(items[first_hidden..].iter().all(|i| !i.unlocked && i.hidden));
-        assert!(items[2..first_hidden].iter().all(|i| !i.unlocked && !i.hidden));
+        assert!(items[4..first_hidden].iter().all(|i| !i.unlocked && !i.hidden && i.progress == 0));
         assert_eq!(items.iter().map(|i| i.gamerscore).sum::<u64>(), 1000);
+    }
+
+    #[test]
+    fn hidden_achievements_with_progress_stay_at_the_bottom() {
+        let state = scratch("hidden");
+        let mods = scratch("hidden-mod");
+        let defs: Vec<serde_json::Value> = serde_json::from_str(CATALOG).unwrap();
+        let hid = defs.iter().find(|d| d["hidden"] == true).unwrap()["id"].as_str().unwrap().to_owned();
+        fs::write(
+            state.join("achievements.json"),
+            format!(r#"{{"profiles":{{"default":{{"entries":{{"{hid}":{{"unlocked":false,"progress":90}}}}}}}}}}"#),
+        )
+        .unwrap();
+        let items = load(&state, &mods);
+        let pos = items.iter().position(|i| i.id == hid).unwrap();
+        assert!(items[pos..].iter().all(|i| i.hidden), "a hidden one in progress isn't moved up");
+        assert!(items[0].progress == 0 || !items[0].hidden);
     }
 
     #[test]

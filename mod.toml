@@ -1,5 +1,5 @@
 name = "Achievement Pop-up"
-version = "1.1.0"
+version = "1.2.0"
 author = "StrawberryEggRoll (animation, sounds and icons: Meritline)"
 description = "Xbox-style animated achievement pop-up with sound, plus real achievement names, descriptions and icons for PengVIn."
 library = "libachievement_popup.so"

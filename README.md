@@ -4,7 +4,7 @@ A native [PengVIn](https://app.radicle.xyz/nodes/seed.radicle.garden/rad:z2K8fti
 
 - **Animated Xbox-style achievement pop-up** with the Xbox unlock sound, drawn inside the game whenever you unlock an achievement. Rare version with its own sound for 40G and up.
 - **Real names, descriptions and icons** for all 54 achievements, so PengVIn's own pop-up and launcher show them too.
-- **In-game achievements list**: every achievement with its icon, description, gamerscore, unlock date or progress.
+- **In-game achievements list**: every achievement with its icon, description, gamerscore, unlock date or progress, sorted like Steam (closest to done first, hidden ones last).
 - Uses the game's own achievement unlocks through PengVIn. **No Xbox account, API key or internet connection needed.**
 
 Only one pop-up ever plays per unlock: with PengVIn's own pop-up on, the mod stays silent and only supplies the names, descriptions and icons. A window in the game offers to switch PengVIn's off (it changes only that one line of `config.toml` and keeps a backup).
@@ -18,7 +18,7 @@ Get `achievement-popup-<version>.zip` from [Releases](../../releases). The zip h
 
 ## Requirements
 
-- PengVIn from the **unstable** channel (the one with mod support), mod ABI v1
+- PengVIn from the **unstable** channel (the one with mod support): 00ca019 or newer, mod ABI v1. Tested on v0.3.0 (e67b305).
 - Linux x86_64
 - About 130 MB of disk space
 

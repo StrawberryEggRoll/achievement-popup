@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 (2026-12-20)
+
+### Changed
+- **Achievements list sorted like Steam.** Achievements you're closest to finishing come first (highest progress at the top), then unlocked ones (newest first), then the remaining locked ones. Hidden achievements always stay at the bottom until unlocked, even if they have progress, so nothing gets spoiled.
+
 ## 1.1.0 (2026-12-17)
 
 ### Added

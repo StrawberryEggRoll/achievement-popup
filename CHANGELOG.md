@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 (2026-12-22)
+
+### Added
+- **Achievements in the pause menu.** A new **Achievements** row in the game's own pause menu (below PengVIn) opens the achievements list right there. B or Esc closes the list and puts you back on the row, still paused. Works with controller, keyboard and mouse.
+- The row comes from VISE (by letilav0), which PengVIn's mod browser offers. Without VISE everything else works as before: the list still opens with Shift + Esc, hold Start then Select, or the Mods page button.
+
+### Changed
+- Tested on PengVIn v0.3.1 (unstable 7202b57, mod API 1.6) with VISE 0.9.1. The mod still only needs mod ABI v1.
+
 ## 1.2.0 (2026-12-20)
 
 ### Changed

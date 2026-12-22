@@ -5,6 +5,7 @@ A native [PengVIn](https://app.radicle.xyz/nodes/seed.radicle.garden/rad:z2K8fti
 - **Animated Xbox-style achievement pop-up** with the Xbox unlock sound, drawn inside the game whenever you unlock an achievement. Rare version with its own sound for 40G and up.
 - **Real names, descriptions and icons** for all 54 achievements, so PengVIn's own pop-up and launcher show them too.
 - **In-game achievements list**: every achievement with its icon, description, gamerscore, unlock date or progress, sorted like Steam (closest to done first, hidden ones last).
+- **Achievements row in the game's pause menu** (with VISE installed) that opens the list without leaving the pause menu.
 - Uses the game's own achievement unlocks through PengVIn. **No Xbox account, API key or internet connection needed.**
 
 Only one pop-up ever plays per unlock: with PengVIn's own pop-up on, the mod stays silent and only supplies the names, descriptions and icons. A window in the game offers to switch PengVIn's off (it changes only that one line of `config.toml` and keeps a backup).
@@ -14,6 +15,10 @@ Only one pop-up ever plays per unlock: with PengVIn's own pop-up on, the mod sta
 | Pop-up | Rare pop-up (40G+) |
 |---|---|
 | ![Achievement pop-up](docs/popup.jpg) | ![Rare achievement pop-up](docs/rare-popup.jpg) |
+
+| Pause menu row (with VISE) | Opened from the pause menu |
+|---|---|
+| ![Achievements in the pause menu](docs/pause-menu.jpg) | ![Achievements list opened from the pause menu](docs/pause-menu-list.jpg) |
 
 ![Achievements list](docs/achievements-list.jpg)
 
@@ -26,7 +31,8 @@ Get `achievement-popup-<version>.zip` from [Releases](../../releases). The zip h
 
 ## Requirements
 
-- PengVIn from the **unstable** channel (the one with mod support): 00ca019 or newer, mod ABI v1. Tested on v0.3.0 (e67b305).
+- PengVIn 00ca019 or newer (mod ABI v1). Tested on v0.3.1 (unstable 7202b57).
+- Optional: **VISE** (0.9.1 or newer, from PengVIn's mod browser) for the Achievements row in the pause menu.
 - Linux x86_64
 - About 130 MB of disk space
 
@@ -46,9 +52,10 @@ Get `achievement-popup-<version>.zip` from [Releases](../../releases). The zip h
 |---|---|
 | Keyboard | **Shift + Esc** |
 | Controller | hold **Start**, then press **Select** |
-| Menu | Pause → PengVIn → Mods → Achievement Pop-up → **Show achievements** |
+| Pause menu | **Achievements** (needs VISE) |
+| Mods page | Pause → PengVIn → Mods → Achievement Pop-up → **Show achievements** |
 
-Scroll with Up/Down, page with LB/RB or Page Up/Down, close with B or Esc. Both shortcuts can be rebound in Pause → PengVIn → Mods.
+Scroll with Up/Down, page with LB/RB or Page Up/Down, close with B or Esc (opened from the pause menu, that takes you back to the pause menu). Both shortcuts can be rebound in Pause → PengVIn → Mods.
 
 ## Settings
 

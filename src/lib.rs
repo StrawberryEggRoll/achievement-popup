@@ -44,6 +44,7 @@ use pengvin_mod::{Host, LogLevel, NativeMod, declare_mod};
 
 mod config_check;
 mod page;
+mod vise;
 
 const CANVAS_W: f32 = 672.0; // Meritline's xbox canvas at 1080p
 const CANVAS_H: f32 = 294.0;
@@ -787,6 +788,8 @@ impl NativeMod for Popup {
             Some(id) => self.action.store(id, Ordering::Relaxed),
             None => host.log(LogLevel::Warn, "couldn't register the Show achievements hotkey"),
         }
+        // "Achievements" row in the game's pause menu, if VISE is installed (see `vise`)
+        vise::attach(host, vise::Callbacks { open: vise_open, is_open: vise_is_open, user });
         Ok(())
     }
 
@@ -896,6 +899,7 @@ impl NativeMod for Popup {
     }
 
     fn shutdown(&self) {
+        vise::detach();
         if let Ok(mut p) = self.page.lock()
             && p.open
         {
@@ -910,6 +914,29 @@ impl NativeMod for Popup {
             self.close_dialog(&mut d);
         }
     }
+}
+
+fn vise_open(user: usize) -> bool {
+    catch_unwind(AssertUnwindSafe(|| {
+        if user == 0 {
+            return false;
+        }
+        // SAFETY: `user` is the live mod registered in `register`; vise::detach runs in shutdown.
+        let m = unsafe { &*(user as *const Popup) };
+        if !m.page.lock().unwrap().open {
+            m.toggle_page();
+        }
+        m.page.lock().unwrap().open
+    }))
+    .unwrap_or(false)
+}
+
+fn vise_is_open(user: usize) -> bool {
+    catch_unwind(AssertUnwindSafe(|| {
+        // SAFETY: as in `vise_open`.
+        user != 0 && unsafe { &*(user as *const Popup) }.page.lock().unwrap().open
+    }))
+    .unwrap_or(false)
 }
 
 unsafe extern "C" fn on_volume(user: usize, _id: ConfigId, value: f64) {

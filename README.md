@@ -31,7 +31,7 @@ Get `achievement-popup-<version>.zip` from [Releases](../../releases). The zip h
 
 ## Requirements
 
-- PengVIn 00ca019 or newer (mod ABI v1). Tested on v0.3.1 (unstable 7202b57).
+- PengVIn **stable 0.3.1 (2aba0df)** or newer, or unstable 00ca019 or newer. Tested on unstable 7202b57.
 - Optional: **VISE** (0.9.1 or newer, from PengVIn's mod browser) for the Achievements row in the pause menu.
 - Linux x86_64
 - About 130 MB of disk space

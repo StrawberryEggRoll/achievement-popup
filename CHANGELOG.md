@@ -7,7 +7,7 @@
 - The row comes from VISE (by letilav0), which PengVIn's mod browser offers. Without VISE everything else works as before: the list still opens with Shift + Esc, hold Start then Select, or the Mods page button.
 
 ### Changed
-- Tested on PengVIn v0.3.1 (unstable 7202b57, mod API 1.6) with VISE 0.9.1. The mod still only needs mod ABI v1.
+- Requires PengVIn stable 0.3.1 (2aba0df) or newer, or unstable 00ca019 or newer. Tested on unstable 7202b57 with VISE 0.9.1.
 
 ## 1.2.0 (2026-12-20)
 

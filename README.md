@@ -1,5 +1,6 @@
 # Achievement Pop-up for PengVIn
 
+I have been notified Meritline supports PengVIn now https://github.com/TN-1/Meritline/releases
 A native [PengVIn](https://app.radicle.xyz/nodes/seed.radicle.garden/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b) mod for the steely wheely automobiley (the car game).
 
 - **Animated Xbox-style achievement pop-up** with the Xbox unlock sound, drawn inside the game whenever you unlock an achievement. Rare version with its own sound for 40G and up.
